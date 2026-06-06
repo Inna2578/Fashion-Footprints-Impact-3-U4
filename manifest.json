@@ -1,0 +1,15 @@
+{
+  "name": "Fashion Footprints Vocabulary",
+  "short_name": "Fashion Vocab",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f4efe8",
+  "theme_color": "#9d6b53",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
